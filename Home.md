@@ -1,6 +1,6 @@
 Welcome to the groundwaterconductivity wiki!
 
-[LUWQ2022 conference poster](https://drive.google.com/file/d/1PTWQidhwE9KJ8diGmnMehTcgp78SVGoM/view?usp=sharing)
+[LUWQ2022 conference poster](https://drive.google.com/file/d/1Mm4QaZBmLjzrAs9THxqi_b3dqNXRdZsL/view?usp=sharing)
 
 [The original Stuyfzand report in Dutch](https://drive.google.com/file/d/1SjAhVdl2GIaPlsDZ9FYumXetAHqef49o/view?usp=sharing)
 
